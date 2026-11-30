@@ -1,3 +1,5 @@
+AI PRACTICALS :
+
 Practical 1 : Set up Python environment for AI and implement a simple reflex or goal-based agent in a toy environment.
 
 Practical 2 : Implement breadth-first search, depth-first search and uniform-cost search on graph or maze problems; compare search cost and path quality.
